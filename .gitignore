@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+
+# Secret keys live in these files. They must never reach GitHub.
+.env
+.env.*
+!.env.example
