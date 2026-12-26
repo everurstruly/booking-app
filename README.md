@@ -13,6 +13,14 @@ npm run dev
 
 Then open http://localhost:3000.
 
+## Test the database rules
+
+```bash
+npm test
+```
+
+The tests build the tables in a temporary database, so they need no account or keys.
+
 ## Put changes online
 
 Push to the `main` branch. Vercel builds the new version and updates the site if the build succeeds.
